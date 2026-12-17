@@ -1,5 +1,5 @@
 {
-  "latest_release_tag": "snapshot-2026-12-16",
+  "latest_release_tag": "snapshot-2026-12-17",
   "assets": [
     {
       "name": "ur5e-raw-success-2026-10-14-block_drawer.tar",
@@ -198,6 +198,12 @@
       "bytes": 1549056000,
       "sha256": "6fdb8e0da8e80b88f6030ab301477c5c4562f309c5ced619449b76237f9855ed",
       "url": "https://github.com/Huang-mini/ur5e_data_backup/releases/download/snapshot-2026-12-16/ur5e-raw-success-2026-12-16-pour_beans.tar"
+    },
+    {
+      "name": "ur5e-raw-success-2026-12-17-pour_beans.tar",
+      "bytes": 2033469440,
+      "sha256": "373caeb969caf40c11c50e637efa0f7792ef9e6cba901d3c7ed360c0237d4ae9",
+      "url": "https://github.com/Huang-mini/ur5e_data_backup/releases/download/snapshot-2026-12-17/ur5e-raw-success-2026-12-17-pour_beans.tar"
     }
   ]
 }
