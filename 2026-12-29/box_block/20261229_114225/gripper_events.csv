@@ -1,0 +1,4 @@
+controller_time_s,event,gripper_state
+743.164,close,1
+747.264,open,0
+749.4639999999999,close,1

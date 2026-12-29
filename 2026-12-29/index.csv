@@ -1,0 +1,5 @@
+date,task,run_id,duration_s,frame_pairs,rtde_samples,source_files,source_bytes,path,asset
+2026-12-29,box_block,20261229_113739,16.209,150,151,606,147143577,2026-12-29/box_block/20261229_113739,ur5e-raw-success-2026-12-29-box_block.tar
+2026-12-29,box_block,20261229_113912,17.702,164,165,662,162065488,2026-12-29/box_block/20261229_113912,ur5e-raw-success-2026-12-29-box_block.tar
+2026-12-29,box_block,20261229_114045,20.528,201,202,810,197662665,2026-12-29/box_block/20261229_114045,ur5e-raw-success-2026-12-29-box_block.tar
+2026-12-29,box_block,20261229_114225,18.254,165,166,666,160939905,2026-12-29/box_block/20261229_114225,ur5e-raw-success-2026-12-29-box_block.tar
