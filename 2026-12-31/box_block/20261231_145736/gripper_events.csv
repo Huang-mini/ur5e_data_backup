@@ -1,0 +1,4 @@
+controller_time_s,event,gripper_state
+828.4929999999999,close,1
+833.4929999999999,open,0
+835.693,close,1
